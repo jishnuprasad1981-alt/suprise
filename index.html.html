@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Chinmayi 💖</title>
+
+  <!-- Cute Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #ffe6ff, #d9e7ff 40%, #fef6e4);
+      color: #2b2b2b;
+      padding: 20px;
+      overflow-x: hidden;
+      animation: fadeInBody 1.1s ease-out;
+    }
+
+    @keyframes fadeInBody {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .floating-hearts::before,
+    .floating-hearts::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle, rgba(255, 182, 193, 0.55) 0 6px, transparent 7px),
+        radial-gradient(circle, rgba(255, 214, 165, 0.5) 0 4px, transparent 5px),
+        radial-gradient(circle, rgba(187, 222, 251, 0.55) 0 5px, transparent 6px);
+      background-size: 120px 160px, 160px 200px, 100px 140px;
+      background-position: 0 0, 40px 80px, 80px 20px;
+      animation: float 26s linear infinite;
+      opacity: 0.4;
+      z-index: -1;
+    }
+
+    .floating-hearts::after {
+      animation-direction: reverse;
+      animation-duration: 32s;
+      opacity: 0.35;
+    }
+
+    @keyframes float {
+      from {
+        transform: translate3d(0, 0, 0);
+      }
+      to {
+        transform: translate3d(0, -200px, 0);
+      }
+    }
+
+    .card {
+      width: 100%;
+      max-width: 1050px;
+      background: rgba(255, 255, 255, 0.82);
+      border-radius: 30px;
+      padding: 26px 24px 30px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 160px;
+      height: 160px;
+      background: linear-gradient(135deg, rgba(255, 192, 203, 0.6), rgba(166, 193, 238, 0.7));
+      border-radius: 50%;
+      top: -60px;
+      right: -40px;
+      filter: blur(2px);
+      opacity: 0.6;
+      z-index: -1;
+      animation: floatBlob 10s ease-in-out infinite alternate;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      background: linear-gradient(135deg, rgba(255, 247, 173, 0.75), rgba(255, 183, 197, 0.65));
+      border-radius: 50%;
+      bottom: -40px;
+      left: -40px;
+      filter: blur(1px);
+      opacity: 0.7;
+      z-index: -1;
+      animation: floatBlob 12s ease-in-out infinite alternate-reverse;
+    }
+
+    @keyframes floatBlob {
+      from {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      to {
+        transform: translate3d(12px, -10px, 0) scale(1.05);
+      }
+    }
+
+    .top-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .text-content {
+      flex: 1 1 280px;
+      min-width: 260px;
+      animation: slideInLeft 0.8s ease-out;
+      animation-delay: 0.15s;
+      animation-fill-mode: both;
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .heading-line {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #ff7aa2;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: "Sacramento", cursive;
+      font-size: 2.8rem;
+      color: #ff4d79;
+      margin-bottom: 8px;
+    }
+
+    .nickname {
+      font-weight: 600;
+      color: #6979f8;
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+
+    .short-line {
+      font-size: 0.98rem;
+      color: #444;
+      margin-bottom: 20px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-primary,
+    .btn-outline {
+      border-radius: 999px;
+      padding: 10px 18px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff7aa2, #ffb3c6);
+      color: #fff;
+      box-shadow: 0 10px 20px rgba(255, 122, 162, 0.45);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #c3c7ff;
+      color: #5a63c1;
+    }
+
+    .btn-primary:hover,
+    .btn-outline:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow: 0 14px 26px rgba(0, 0, 0, 0.12);
+    }
+
+    .btn-primary:active,
+    .btn-outline:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: none;
+    }
+
+    .note-tag {
+      font-size: 0.8rem;
+      color: #888;
+      margin-top: 6px;
+    }
+
+    .hero-photo {
+      flex: 0 1 260px;
+      max-width: 280px;
+      margin: 0 auto;
+      animation: slideInRight 0.9s ease-out;
+      animation-delay: 0.2s;
+      animation-fill-mode: both;
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(26px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .hero-frame {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+      transform: rotate(-1.5deg);
+      animation: gentleFloat 5.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes gentleFloat {
+      from {
+        transform: translateY(0) rotate(-1.5deg);
+      }
+      to {
+        transform: translateY(-8px) rotate(-0.3deg);
+      }
+    }
+
+    .hero-frame img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero-sticker {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.88);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      animation: popIn 0.7s ease-out;
+      animation-delay: 0.9s;
+      animation-fill-mode: both;
+    }
+
+    @keyframes popIn {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) scale(0.7);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(-50%) scale(1);
+      }
+    }
+
+    .hero-sticker span {
+      font-size: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-top: 26px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff7aa2, #7f8cff);
+    }
+
+    .wish-box {
+      margin-top: 10px;
+      border-radius: 20px;
+      background: #fff7fd;
+      padding: 0 16px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.7s ease, padding-bottom 0.4s ease, padding-top 0.4s ease;
+      font-size: 0.93rem;
+      line-height: 1.7;
+      color: #444;
+    }
+
+    .wish-box.open {
+      max-height: 470px;
+      padding-bottom: 14px;
+      padding-top: 16px;
+      animation: fadeInLetter 0.6s ease-out;
+    }
+
+    @keyframes fadeInLetter {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .wish-paragraph + .wish-paragraph {
+      margin-top: 8px;
+    }
+
+    .gallery {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 14px;
+    }
+
+    .photo-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 8px 8px 10px;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14);
+      position: relative;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      opacity: 0;
+      transform: translateY(18px) scale(0.97);
+    }
+
+    .photo-card.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    }
+
+    .photo-card:nth-child(2n) {
+      transform: rotate(-1.5deg);
+    }
+
+    .photo-card:nth-child(2n + 1) {
+      transform: rotate(1.6deg);
+    }
+
+    .photo-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .photo-card img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .photo-caption {
+      font-size: 0.78rem;
+      margin-top: 6px;
+      text-align: center;
+      color: #555;
+    }
+
+    .ending {
+      margin-top: 26px;
+      text-align: center;
+      font-size: 0.98rem;
+      color: #444;
+      animation: fadeInLetter 0.8s ease-out;
+      animation-delay: 0.4s;
+      animation-fill-mode: both;
+    }
+
+    .ending span {
+      display: block;
+      margin-top: 8px;
+      font-family: "Sacramento", cursive;
+      font-size: 1.7rem;
+      color: #ff4d79;
+    }
+
+    /* Confetti */
+    .confetti-piece {
+      position: fixed;
+      top: -10px;
+      font-size: 1.1rem;
+      pointer-events: none;
+      animation: confettiFall 3.2s linear forwards;
+      z-index: 5;
+    }
+
+    @keyframes confettiFall {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translate3d(20px, 110vh, 0) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .card {
+        padding: 20px 18px 24px;
+        border-radius: 24px;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .hero-photo {
+        max-width: 230px;
+      }
+    }
+  </style>
+</head>
+
+<body class="floating-hearts">
+  <div class="card">
+    <div class="top-section">
+      <div class="text-content">
+        <div class="heading-line">Today is all about you ✨</div>
+        <h1>Happy Birthday, Chinmayi ❤️</h1>
+        <div class="nickname">To my bestest, most chaotic and most precious Chinmayi 💘</div>
+        <p class="short-line">
+          I still don't know what I did to deserve you, but I'm so, so glad the universe decided to put you in my life.
+          This little website is just my way of freezing some of our memories and telling you how loved you are.
+        </p>
+        <div class="btn-row">
+          <button class="btn-primary" onclick="toggleWish()">💌 Tap to read your birthday letter</button>
+          <button class="btn-outline" onclick="scrollToGallery()">📸 Scroll to our memories</button>
+        </div>
+        <div class="note-tag">(Warning: high chance of happy tears 🥹)</div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="hero-frame">
+          <!-- Main vertical mirror / anime style image -->
+          <img src="hero-photo.jpg.jpg" alt="Best friend mirror photo" />
+          <div class="hero-sticker">
+            <span>⭐</span> my comfort person
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title">A letter from me to you</h2>
+    <div id="wishBox" class="wish-box">
+      <p class="wish-paragraph">
+        Happy birthday, my love. If I could pack all my feelings into words, your screen would probably explode, but I'm
+        still going to try. You are the person I run to with my stupid jokes, overthinking, rants, and random midnight
+        thoughts. Somehow you always know exactly what to say — or when to just stay and listen.
+      </p>
+      <p class="wish-paragraph">
+        I’ve watched you grow, struggle, laugh till your stomach hurts, and still choose kindness every single time.
+        You have no idea how inspiring that is. You’re not just my best friend, you’re my safe place, my biggest
+        cheerleader, and the main character of half my favourite memories.
+      </p>
+      <p class="wish-paragraph">
+        On your birthday, I just want you to remember this: you deserve all the soft things in life — the warm hugs,
+        the genuine love, the quiet peace, the loud laughter, the success you don’t even see coming. I’ll be here,
+        annoying you, hyping you, and standing right beside you through all of it.
+      </p>
+      <p class="wish-paragraph">
+        Thank you for being you — for your chaos, your caring heart, your silly faces, your random voice notes, your
+        honest advice, and the way you make even the most normal day feel a little bit special.
+      </p>
+      <p class="wish-paragraph">
+        I love you more than I will ever properly say in words. Happiest birthday, my forever person. 🎂💫
+      </p>
+    </div>
+
+    <h2 id="memories" class="section-title">Tiny snapshots of a very big love</h2>
+    <div class="gallery">
+      <div class="photo-card">
+        <img src="Screenshot 2025-09-25 074242.png" alt="Mirror selfie" />
+        <div class="photo-caption">The classic mirror selfie era ✨</div>
+      </div>
+      <div class="photo-card">
+        <img src="Screenshot 2025-09-25 074234.png" alt="College look" />
+        <div class="photo-caption">You + ID card = officially the cutest on campus 🤌</div>
+      </div>
+      <div class="photo-card">
+        <img src="Screenshot 2025-09-25 074221.png" alt="Full outfit" />
+        <div class="photo-caption">Main character energy, every. single. day.</div>
+      </div>
+      <div class="photo-card">
+        <img src="Screenshot 2025-11-23 163224.png" alt="Smiling photo" />
+        <div class="photo-caption">This smile should honestly be illegal, it’s too perfect 😤💗</div>
+      </div>
+      <div class="photo-card">
+        <img src="Screenshot g2025-11-13 192014.png" alt="Another smiling photo" />
+        <div class="photo-caption">Proof that sunshine can exist in human form 🌞</div>
+      </div>
+      <div class="photo-card">
+        <img src="hero-photo.jpg.jpg" alt="Anime style" />
+        <div class="photo-caption">Even as an illustration, you’re still the cutest.</div>
+      </div>
+    </div>
+
+    <div class="ending">
+      No matter how many birthdays pass, just remember: you will always be my person.
+      <span>With all my love, always. 💖</span>
+    </div>
+  </div>
+
+  <script>
+    let confettiDone = false;
+
+    function toggleWish() {
+      const box = document.getElementById("wishBox");
+      const willOpen = !box.classList.contains("open");
+      box.classList.toggle("open");
+
+      if (willOpen && !confettiDone) {
+        launchConfetti();
+        confettiDone = true;
+      }
+    }
+
+    function scrollToGallery() {
+      const memories = document.getElementById("memories");
+      memories.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function launchConfetti() {
+      const emojis = ["🎉", "✨", "💖", "🎂", "🌸"]; 
+      const pieces = 40;
+      for (let i = 0; i < pieces; i++) {
+        const conf = document.createElement("span");
+        conf.className = "confetti-piece";
+        conf.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        conf.style.left = Math.random() * 100 + "vw";
+        conf.style.animationDelay = Math.random() * 0.6 + "s";
+        document.body.appendChild(conf);
+        setTimeout(() => conf.remove(), 3600);
+      }
+    }
+
+    // Reveal gallery cards smoothly when scrolling
+    const cards = document.querySelectorAll(".photo-card");
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.9;
+      cards.forEach((card, index) => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < triggerBottom) {
+          card.classList.add("visible");
+          card.style.transitionDelay = index * 0.05 + "s";
+        }
+      });
+    }
+
+    window.addEventListener("scroll", revealOnScroll);
+    window.addEventListener("load", revealOnScroll);
+  </script>
+</body>
+</html>
